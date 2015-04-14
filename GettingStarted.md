@@ -15,7 +15,7 @@ public class MyArgs
 }
 ```
 
-The created options [can be customized](Autowiring.md) by adding Attributes to the properties.
+The created options [can be customized](Autowiring) by adding Attributes to the properties.
 
 ### Parse the arguments into the container ###
 To parse the `string[] args` from your Main() method to the container class, add a `using MiP.ShellArgs;` and call
