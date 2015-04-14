@@ -42,6 +42,8 @@ The property may be of any .NET type. The Parser supports many of the [standard 
 ### Attributes ###
 The generated options can be customized by attaching the following .NET attributes to the properties
 
+| Attribute | action |
+|:--------------------|:------------------------------|
 | `[OptionAttribute]` | change the name of the option |
 | `[AliasesAttribute]` | add aliases to the option |
 | `[PositionAttribute]` | make the option positional |
