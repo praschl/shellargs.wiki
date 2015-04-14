@@ -42,7 +42,7 @@ The property may be of any .NET type. The Parser supports many of the [standard 
 ### Attributes ###
 The generated options can be customized by attaching the following .NET attributes to the properties
 
-| Attribute | action |
+| Attribute | Description |
 |:--------------------|:------------------------------|
 | `[OptionAttribute]` | change the name of the option |
 | `[AliasesAttribute]` | add aliases to the option |
@@ -133,7 +133,8 @@ In case your property is a collection, you need to use the extension method `ICo
 ### ParsingContext ###
 The `class ParsingContext<TContainer, TArgument>` has the following properties
 
-| `TContainer Container` | Access to the container for which the handler is called |
+| Property | Description |
 |:-----------------------|:--------------------------------------------------------|
+| `TContainer Container` | Access to the container for which the handler is called |
 | `string Option` | Name of the parsed option |
 | `TValue Value` | Value which was parsed from the args |
