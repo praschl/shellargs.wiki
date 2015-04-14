@@ -88,4 +88,4 @@ The last positional option may be a collection:
 Options can be positional and required at the same time and you can also mix required and non-required positional options. But sorted by position, required options must be the first and all non-required options must follow.
 
 ## Converting values to the options type ##
-Values for options are converted to the options actual type before a handler is called (the converted value is given to the handler in an instance of `ParsingContext<T>`). Here is a list of [supported types](SupportedTypes.md).
+Values for options are converted to the options actual type before a handler is called (the converted value is given to the handler in an instance of `ParsingContext<T>`). Here is a list of [supported types](SupportedTypes).
