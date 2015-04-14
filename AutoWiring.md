@@ -37,7 +37,7 @@ For each property in the class an option will be generated with the name and typ
 
 Getters and setters may be private, protected or internal. A setter is not required at all, but if the property does not have a setter at all (not even a private one) the propertys type must implement `ICollection<T>` and be initialized in the constructor. Properties which are of a type which implements `ICollection<T>` do not need to be initialized if a setter is present, the parser will try to create an instance of the collection itself.
 
-The property may be of any .NET type. The Parser supports many of the [standard .NET types](SupportedTypes.md), enums and `Nullable<T>`. Collections which implement `ICollection<T>` are also supported and [support for custom types](SupportedTypes#Custom_types.md) is easy to add.
+The property may be of any .NET type. The Parser supports many of the [standard .NET types](SupportedTypes), enums and `Nullable<T>`. Collections which implement `ICollection<T>` are also supported and [support for custom types](SupportedTypes#Custom_types) is easy to add.
 
 ### Attributes ###
 The generated options can be customized by attaching the following .NET attributes to the properties
@@ -54,7 +54,7 @@ Aliases can be added to the option by adding `[Aliases("a1", "a2")]`
 
 The options name and aliases are all case insensitive.
 
-Make the option positional with `[Position(1)]`. The option can then be used as first argument without specifying the name of the option. Positional options have a few [restrictions](PositionalOptions.md), too.
+Make the option positional with `[Position(1)]`. The option can then be used as first argument without specifying the name of the option. Positional options have a few [restrictions](PositionalOptions), too.
 
 `[Required]` makes the option required. The used must specify a value for it.
 
